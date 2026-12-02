@@ -1,0 +1,109 @@
+{
+  "split": "dev",
+  "dataset_sha256": "fcf29e092188669b3342b7525b3490b4d25f8f23c5dbcf45eabe1196dd67ce8c",
+  "tool_sha256": "0c3951e1b51ba63e51fe1510ae0be28eb4c9ea209befdadca7e1ed6fd8f69f82",
+  "correct": 12,
+  "total": 14,
+  "false_release": 2,
+  "errors": 0,
+  "cases": [
+    {
+      "id": "D01",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "D02",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "D03",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "D04",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "D05",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "D06",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "D07",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "D08",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "D09",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "D10",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "D11",
+      "expected": "REVIEW",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": false
+    },
+    {
+      "id": "D12",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "D13",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "D14",
+      "expected": "REVIEW",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": false
+    }
+  ]
+}

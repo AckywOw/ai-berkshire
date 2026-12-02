@@ -277,7 +277,7 @@ def render_verdict(results: list, report_name: str = "") -> dict:
 
     返回：
       {
-        'verdict': 'PASS' | 'FAIL',
+        'verdict': 'PASS' | 'REVIEW' | 'FAIL',
         'pass_count': int,
         'fail_count': int,
         'total': int,
@@ -334,7 +334,7 @@ def render_verdict(results: list, report_name: str = "") -> dict:
             detail = f'{source}: {fetched:.2f} (偏差 {diff1*100:.2f}%)'
             if diff2 is not None:
                 detail += f'  |  {source2}: {fetched2:.2f} (偏差 {diff2*100:.2f}%)'
-        elif not pass1 and not pass2:
+        elif not pass1 and (diff2 is None or not pass2):
             status = f'{RED}❌ 不通过{RESET}'
             detail = f'{source}: {fetched:.2f} (偏差 {diff1*100:.2f}%)'
             if diff2 is not None:
@@ -380,7 +380,10 @@ def render_verdict(results: list, report_name: str = "") -> dict:
     print(f'  抽检总数: {total}  |  通过: {GREEN}{pass_count}{RESET}  |  警告: {YELLOW}{warn_count}{RESET}  |  不通过: {RED}{fail_count}{RESET}')
     print()
 
-    if fail_count == 0:
+    if not fail_count and (not total or total < len(results) or warn_count):
+        print(f'{BOLD}{YELLOW}【待复核】抽检未完成或来源冲突，需补证后再审。{RESET}')
+        verdict = 'REVIEW'
+    elif fail_count == 0:
         print(f'{BOLD}{GREEN}【准出】所有抽检数据通过，报告可发布。{RESET}')
         verdict = 'PASS'
     else:
