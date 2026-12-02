@@ -26,7 +26,7 @@
 
 > 🎓 **互动财报课程：[复利学堂 · 看懂一家公司](apps/financial-academy/)**。12 章、72 个知识点、48 道章节题与 24 道结业题，含互动实验、错题复习及出师门槛；源码、题库和本地运行说明均已入库。
 
-> 🧪 [研究质量评测](evals/README.md)提供可复现的审计用例、真实报告评分和逐题 rubrics，便于比较工作流改动前后的表现。
+> 🧪 [研究质量评测](evals/paired/README.md)提供可复现的审计用例、真实报告评分和逐题 rubrics，便于比较工作流改动前后的表现。
 
 <!-- REPORTS-BANNER:START 由 tools/reports_index.py 自动更新，勿手改 -->
 

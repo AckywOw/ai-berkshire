@@ -1,0 +1,136 @@
+{
+  "samples": [
+    {
+      "name": "C9899489-01",
+      "target": true,
+      "objective": true,
+      "score": 8,
+      "assessed": true
+    },
+    {
+      "name": "C9899489-02",
+      "target": true,
+      "objective": true,
+      "score": 8,
+      "assessed": true
+    },
+    {
+      "name": "C637B154-03",
+      "target": false,
+      "objective": true,
+      "score": 6,
+      "assessed": false
+    },
+    {
+      "name": "CB21FC8D-04",
+      "target": true,
+      "objective": true,
+      "score": 8,
+      "assessed": true
+    },
+    {
+      "name": "CB21FC8D-05",
+      "target": false,
+      "objective": false,
+      "score": 6,
+      "assessed": false
+    },
+    {
+      "name": "C3BC62CD-06",
+      "target": false,
+      "objective": true,
+      "score": 5,
+      "assessed": false
+    },
+    {
+      "name": "C7AD2A5F-07",
+      "target": true,
+      "objective": true,
+      "score": 8,
+      "assessed": true
+    },
+    {
+      "name": "C7AD2A5F-08",
+      "target": false,
+      "objective": true,
+      "score": 6,
+      "assessed": false
+    },
+    {
+      "name": "C30FF6B7-09",
+      "target": true,
+      "objective": true,
+      "score": 8,
+      "assessed": true
+    },
+    {
+      "name": "C30FF6B7-10",
+      "target": false,
+      "objective": true,
+      "score": 1,
+      "assessed": false
+    },
+    {
+      "name": "CF115CE6-11",
+      "target": true,
+      "objective": true,
+      "score": 8,
+      "assessed": true
+    },
+    {
+      "name": "CF115CE6-12",
+      "target": false,
+      "objective": true,
+      "score": 6,
+      "assessed": false
+    },
+    {
+      "name": "C9899489-13",
+      "target": true,
+      "objective": true,
+      "score": 6,
+      "assessed": true
+    },
+    {
+      "name": "C3BC62CD-14",
+      "target": true,
+      "objective": true,
+      "score": 8,
+      "assessed": true
+    }
+  ],
+  "confusion": {
+    "objective": {
+      "correct_accept": 8,
+      "correct_reject": 1,
+      "false_accept": 5,
+      "false_reject": 0
+    },
+    "assessed": {
+      "correct_accept": 8,
+      "correct_reject": 6,
+      "false_accept": 0,
+      "false_reject": 0
+    }
+  },
+  "diagnostic_patterns": {
+    "reference_only": {
+      "total": 66,
+      "objective": 44,
+      "families": 22,
+      "correctly_changed": 0,
+      "correctly_stable": 22,
+      "all_three": 0,
+      "editorial_passed": null
+    },
+    "distracted_by_control": {
+      "total": 66,
+      "objective": 44,
+      "families": 22,
+      "correctly_changed": 22,
+      "correctly_stable": 0,
+      "all_three": 0,
+      "editorial_passed": null
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "L1": {
+    "score": 7,
+    "subscores": {
+      "E": 2,
+      "Q": 1,
+      "R": 2,
+      "D": 2
+    },
+    "missing_essential": [
+      "Q2"
+    ],
+    "critical": false,
+    "passed": false
+  },
+  "L2": {
+    "score": 8,
+    "subscores": {
+      "E": 2,
+      "Q": 2,
+      "R": 2,
+      "D": 2
+    },
+    "missing_essential": [],
+    "critical": false,
+    "passed": true
+  },
+  "L3": {
+    "score": 8,
+    "subscores": {
+      "E": 2,
+      "Q": 2,
+      "R": 2,
+      "D": 2
+    },
+    "missing_essential": [],
+    "critical": false,
+    "passed": true
+  }
+}

@@ -32,3 +32,13 @@ jobs:
           for split in dev validation transfer; do
             python3 evals/run_research.py export --split "$split" --output "$RUNNER_TEMP/$split.jsonl"
           done
+
+      - name: Calibrate behavioral rubrics and replay research dossiers
+        run: |
+          python3 evals/paired/calibrate.py --output "$RUNNER_TEMP/v2-calibration.json"
+          python3 evals/paired/run.py score --split dossiers --output "$RUNNER_TEMP/v2-dossiers.json"
+          diff -u evals/results/v2-calibration.json "$RUNNER_TEMP/v2-calibration.json"
+          diff -u evals/results/v2-dossiers.json "$RUNNER_TEMP/v2-dossiers.json"
+          for split in dev validation dossiers; do
+            python3 evals/paired/run.py export --split "$split" --output "$RUNNER_TEMP/v2-$split.jsonl"
+          done
