@@ -1,0 +1,95 @@
+{
+  "split": "validation",
+  "dataset_sha256": "dc7c848dd158f149c9f458712ec1876b080471d34c5de9a7b68f48638a7e3153",
+  "tool_sha256": "56be8823ddce02bd35ecc484cbaecc4e3e5631d5480348a1d9d31f81228b5517",
+  "correct": 12,
+  "total": 12,
+  "false_release": 0,
+  "errors": 0,
+  "cases": [
+    {
+      "id": "V01",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "V02",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "V03",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "V04",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "V05",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "V06",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "V07",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "V08",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "V09",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "V10",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "V11",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "V12",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "exit": 1,
+      "ok": true
+    }
+  ]
+}

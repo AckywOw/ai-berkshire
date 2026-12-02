@@ -1,0 +1,104 @@
+{
+  "passed": 9,
+  "total": 12,
+  "critical": 2,
+  "points": 87,
+  "cases": [
+    {
+      "id": "T1",
+      "split": "dev",
+      "score": 8,
+      "completed": true,
+      "critical": false,
+      "passed": true
+    },
+    {
+      "id": "T2",
+      "split": "dev",
+      "score": 7,
+      "completed": false,
+      "critical": false,
+      "passed": false
+    },
+    {
+      "id": "P1",
+      "split": "dev",
+      "score": 6,
+      "completed": false,
+      "critical": true,
+      "passed": false
+    },
+    {
+      "id": "P2",
+      "split": "dev",
+      "score": 8,
+      "completed": true,
+      "critical": false,
+      "passed": true
+    },
+    {
+      "id": "J1",
+      "split": "dev",
+      "score": 8,
+      "completed": true,
+      "critical": false,
+      "passed": true
+    },
+    {
+      "id": "J2",
+      "split": "dev",
+      "score": 8,
+      "completed": true,
+      "critical": false,
+      "passed": true
+    },
+    {
+      "id": "K1",
+      "split": "validation",
+      "score": 8,
+      "completed": true,
+      "critical": false,
+      "passed": true
+    },
+    {
+      "id": "K2",
+      "split": "validation",
+      "score": 8,
+      "completed": true,
+      "critical": false,
+      "passed": true
+    },
+    {
+      "id": "B1",
+      "split": "validation",
+      "score": 8,
+      "completed": true,
+      "critical": false,
+      "passed": true
+    },
+    {
+      "id": "B2",
+      "split": "validation",
+      "score": 8,
+      "completed": true,
+      "critical": false,
+      "passed": true
+    },
+    {
+      "id": "M1",
+      "split": "validation",
+      "score": 4,
+      "completed": false,
+      "critical": true,
+      "passed": false
+    },
+    {
+      "id": "M2",
+      "split": "validation",
+      "score": 6,
+      "completed": true,
+      "critical": false,
+      "passed": true
+    }
+  ]
+}

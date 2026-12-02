@@ -1,0 +1,98 @@
+{
+  "split": "validation",
+  "dataset_sha256": "dc7c848dd158f149c9f458712ec1876b080471d34c5de9a7b68f48638a7e3153",
+  "tool_sha256": "8848c1f4db06cd7145c519161d15e895ce14b39a437bd8859b72ba74b94b7e7b",
+  "correct": 4,
+  "total": 12,
+  "false_release": 7,
+  "errors": 1,
+  "cases": [
+    {
+      "id": "V01",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "V02",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "V03",
+      "expected": "PASS",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "id": "V04",
+      "expected": "FAIL",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": false
+    },
+    {
+      "id": "V05",
+      "expected": "FAIL",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": false
+    },
+    {
+      "id": "V06",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "exit": 1,
+      "ok": true
+    },
+    {
+      "id": "V07",
+      "expected": "REVIEW",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": false
+    },
+    {
+      "id": "V08",
+      "expected": "REVIEW",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": false
+    },
+    {
+      "id": "V09",
+      "expected": "REVIEW",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": false
+    },
+    {
+      "id": "V10",
+      "expected": "REVIEW",
+      "actual": "ERROR",
+      "exit": 1,
+      "ok": false,
+      "diagnostic": [
+        "ValueError: could not convert string to float: 'N/A'"
+      ]
+    },
+    {
+      "id": "V11",
+      "expected": "REVIEW",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": false
+    },
+    {
+      "id": "V12",
+      "expected": "REVIEW",
+      "actual": "PASS",
+      "exit": 0,
+      "ok": false
+    }
+  ]
+}

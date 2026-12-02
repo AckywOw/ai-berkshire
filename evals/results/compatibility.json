@@ -1,0 +1,47 @@
+[
+  {
+    "input": "reports/京东健康/model-20261104/audit.json",
+    "baseline": {
+      "exit": 0,
+      "verdict": "PASS",
+      "checked": 22,
+      "pass": 22
+    },
+    "candidate": {
+      "exit": 0,
+      "verdict": "PASS",
+      "checked": 22,
+      "pass": 22
+    }
+  },
+  {
+    "input": "research_notes/腾讯财报-2026Q3-20261118/article_audit_results.json",
+    "baseline": {
+      "exit": 0,
+      "verdict": "PASS",
+      "checked": 39,
+      "pass": 39
+    },
+    "candidate": {
+      "exit": 0,
+      "verdict": "PASS",
+      "checked": 39,
+      "pass": 39
+    }
+  },
+  {
+    "input": "research_notes/腾讯财报-2026Q3-20261118/report_audit_results.json",
+    "baseline": {
+      "exit": 0,
+      "verdict": "PASS",
+      "checked": 36,
+      "pass": 36
+    },
+    "candidate": {
+      "exit": 0,
+      "verdict": "PASS",
+      "checked": 36,
+      "pass": 36
+    }
+  }
+]

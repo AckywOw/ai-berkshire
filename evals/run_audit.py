@@ -20,18 +20,24 @@ def run_split(checkout, split):
     for case in cases:
         command = [sys.executable, str(checkout / 'tools/report_audit.py'), 'verdict',
                    '--results', json.dumps(case['rows'], ensure_ascii=False), '--output-json']
-        proc = subprocess.run(command, capture_output=True, text=True, encoding='utf-8', timeout=15)
-        # The public CLI prints the human report followed by a JSON object, also on rejection.
+        actual, exit_code, diagnostic = 'ERROR', None, ''
         try:
+            proc = subprocess.run(command, capture_output=True, text=True, encoding='utf-8', timeout=15)
+            exit_code = proc.returncode
+            # The public CLI prints a human report followed by a JSON object, also on rejection.
             summary = json.loads(proc.stdout[proc.stdout.rindex('\n{') + 1:])
             actual = summary['verdict']
+        except UnicodeError as exc:
+            diagnostic = type(exc).__name__
         except (ValueError, KeyError, TypeError):
-            actual = 'ERROR'
+            diagnostic = (proc.stderr or proc.stdout).strip().splitlines()[-1:]
+        except (OSError, subprocess.TimeoutExpired) as exc:
+            diagnostic = type(exc).__name__
         expected = case['expected']
-        ok = actual == expected and proc.returncode == (0 if expected == 'PASS' else 1)
-        result = dict(id=case['id'], expected=expected, actual=actual, exit=proc.returncode, ok=ok)
+        ok = actual == expected and exit_code == (0 if expected == 'PASS' else 1)
+        result = dict(id=case['id'], expected=expected, actual=actual, exit=exit_code, ok=ok)
         if actual == 'ERROR':
-            result['diagnostic'] = (proc.stderr or proc.stdout).strip().splitlines()[-1:]
+            result['diagnostic'] = diagnostic
         results.append(result)
     return dict(split=split, dataset_sha256=hashlib.sha256(dataset).hexdigest(),
                 tool_sha256=hashlib.sha256((checkout/'tools/report_audit.py').read_bytes()).hexdigest(),
